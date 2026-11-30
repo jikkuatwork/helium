@@ -1,0 +1,27 @@
+{
+  "digest": "sha256:b1af12297bd5fb4d3c48a5bf3114f4c4e9444c554622b88bc47960d38dbe4c43",
+  "inputs": {
+    "symbolHash": "sha256:b3bff7b2d791b4c33f0a7722ffb1c03d9f51fbf434b7bc09ac7394cf580d96bc",
+    "themeColor": "#ffc21a",
+    "name": "Helium",
+    "subtitle": "Local text-to-speech, speech-to-text and a language model in one small Go binary. No Python, no Docker, no accounts.",
+    "iconStyle": "flat"
+  },
+  "generator": {
+    "id": "holm app identity generate",
+    "version": "0.325.0",
+    "dependencies": {}
+  },
+  "outputs": {
+    "web/404.html": "sha256:489c37c9a555e1e2cc4c7914d1b4cc87d61c0e646c8abc38d737e4e8b62abb54",
+    "web/apple-touch-icon.png": "sha256:5496cdea70696a09197f957d3f98009249f52ea960748941069476479222bdf1",
+    "web/favicon.ico": "sha256:c0ee54edc0398800620fed54837fb52b618edf7c58b1fac39fc61bf46e69e7bd",
+    "web/favicon.png": "sha256:f68cb9ea72a497d7743dc6c51924f070945769f451d64f9dc92b3ac5e801a46c",
+    "web/favicon.svg": "sha256:951ae5f1647938d7ca61668ef47baa39365754068503a3cfa1dd573a93f7db04",
+    "web/icon-192.png": "sha256:df7b885dc6120285d819d9f375d1a6c8001e6161201cec48d70021485fb8f645",
+    "web/icon-512.png": "sha256:94d7bcf1c4417dcdd5e4c420b8c6ab4c830d0f8616a04b1f3a58d6388cc5e766",
+    "web/icon-maskable-512.png": "sha256:82f29301e3871c7b4e1d8614de23e39c0e6a0fa3b16364edbb950efde0690861",
+    "web/manifest.webmanifest": "sha256:8ad8366bf5fa9bf99b9889683a73fdcb656c5c1cc99c2b84afb94796f1d90054",
+    "web/social_preview.png": "sha256:7ec30dd8b42c8e246aacbb5a8d31512bb7d3e33424d9bf1e74e6f87f09a8d2fe"
+  }
+}

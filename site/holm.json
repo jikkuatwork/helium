@@ -1,0 +1,9 @@
+{
+  "name": "helium",
+  "title": "Helium",
+  "shortName": "Helium",
+  "description": "Local text-to-speech, speech-to-text and a language model in one small Go binary. No Python, no Docker, no accounts.",
+  "themeColor": "#FFC21A",
+  "iconStyle": "flat",
+  "web": { "spa": false }
+}
